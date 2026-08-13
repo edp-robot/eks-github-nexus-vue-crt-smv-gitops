@@ -1,0 +1,1 @@
+1. Application vue-crt-smv-gitops has been successfully deployed!!
